@@ -1,0 +1,5 @@
+﻿Methode,Valeur_Totale_Transportee_DH,Valeur_Totale_Disponible_DH,Taux_Satisfaction_Valeur_%,Quantite_Totale_Chargee,Quantite_Totale_Disponible,Taux_Satisfaction_Quantite_%,Nombre_Camions_Utilises,Nombre_Camions_Disponibles,Taux_Moyen_Remplissage_Poids_%,Taux_Moyen_Remplissage_Volume_%,Taux_Moyen_Remplissage_Palettes_%,Valeur_Par_kg_DH,Valeur_Par_m3_DH,Temps_Execution_s
+manual,451600.0,514200.0,87.826,129,194,66.495,5,5,70.298,73.232,100.0,105.121,10721.747,0.089
+simple,466500.0,514200.0,90.723,162,194,83.505,5,5,67.246,61.492,100.0,110.232,12266.632,0.087
+improved,468600.0,514200.0,91.132,153,194,78.866,5,5,67.743,63.058,100.0,109.486,12009.226,0.097
+optimisation_exacte,469200.0,514200.0,91.249,161,194,82.99,5,5,68.862,75.095,99.833,105.676,11008.916,0.0

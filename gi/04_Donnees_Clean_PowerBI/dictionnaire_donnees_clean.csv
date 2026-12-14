@@ -1,0 +1,27 @@
+﻿Table,Colonne,Type_Recommande,Description
+produits_clean,Code_Produit,Texte,Identifiant unique du produit.
+produits_clean,Designation,Texte,Nom du produit nettoye.
+produits_clean,Categorie,Texte,Famille logistique du produit.
+produits_clean,Poids_kg,Decimal,Poids unitaire en kilogrammes.
+produits_clean,Volume_m3,Decimal,Volume unitaire en metres cubes.
+produits_clean,Valeur_DH,Entier,Valeur unitaire du produit en dirhams.
+produits_clean,Quantite_Disponible,Entier,Stock disponible avant chargement.
+produits_clean,Palettes_Unitaires,Decimal,Nombre de palettes consommees par unite.
+produits_clean,Priorite,Entier 1-5,Priorite logistique du produit.
+produits_clean,Fragile,Oui/Non,Produit fragile ou non.
+camions_clean,Code_Camion,Texte,Identifiant unique du camion.
+camions_clean,Type_Camion,Texte,Designation du type de camion.
+camions_clean,Capacite_Poids_kg,Decimal,Capacite maximale en poids.
+camions_clean,Capacite_Volume_m3,Decimal,Capacite maximale en volume.
+camions_clean,Capacite_Palettes,Decimal,Capacite maximale en palettes.
+camions_clean,Cout_Utilisation_DH,Entier,Cout fixe d'utilisation du camion.
+affectations_clean,Code_Camion,Texte,Cle etrangere vers camions_clean.
+affectations_clean,Code_Produit,Texte,Cle etrangere vers produits_clean.
+affectations_clean,Quantite_Chargee,Entier,Nombre d'unites chargees dans le camion.
+affectations_clean,Poids_kg,Decimal,Poids total recalcule = quantite x poids unitaire.
+affectations_clean,Volume_m3,Decimal,Volume total recalcule = quantite x volume unitaire.
+affectations_clean,Palettes,Decimal,Palettes recalculees et arrondies a 2 decimales.
+affectations_clean,Valeur_DH,Entier,Valeur totale recalculee = quantite x valeur unitaire.
+kpi_camions_clean,Taux_Remplissage_Poids_%,Decimal,Poids_Charge_kg / Capacite_Poids_kg x 100.
+kpi_camions_clean,Taux_Remplissage_Volume_%,Decimal,Volume_Charge_m3 / Capacite_Volume_m3 x 100.
+kpi_camions_clean,Taux_Remplissage_Palettes_%,Decimal,Palettes_Chargees / Capacite_Palettes x 100.

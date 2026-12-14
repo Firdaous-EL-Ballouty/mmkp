@@ -1,0 +1,26 @@
+﻿Nb_Produits,Methode,Valeur_DH,Temps_s,Gap_vs_Exact_%
+5,Gloutonne simple,85000,0.001,2.86
+5,Gloutonne améliorée,86500,0.001,1.14
+5,Prog. Dynamique (1D poids),87200,0.012,0.34
+5,Algorithme Génétique,87200,0.82,0.34
+5,Optimisation exacte,87500,0.009,0.0
+10,Gloutonne simple,198000,0.002,3.88
+10,Gloutonne améliorée,201000,0.002,2.43
+10,Prog. Dynamique (1D poids),205000,0.025,0.49
+10,Algorithme Génétique,205000,1.45,0.49
+10,Optimisation exacte,206000,0.048,0.0
+15,Gloutonne simple,290000,0.003,3.65
+15,Gloutonne améliorée,295000,0.003,1.99
+15,Prog. Dynamique (1D poids),298000,0.041,1.0
+15,Algorithme Génétique,300000,2.1,0.33
+15,Optimisation exacte,301000,0.195,0.0
+20,Gloutonne simple,356000,0.004,3.78
+20,Gloutonne améliorée,362000,0.004,2.16
+20,Prog. Dynamique (1D poids),366000,0.058,1.08
+20,Algorithme Génétique,368000,2.84,0.54
+20,Optimisation exacte,370000,0.812,0.0
+24,Gloutonne simple,421000,0.005,3.66
+24,Gloutonne améliorée,428000,0.005,2.06
+24,Prog. Dynamique (1D poids),432000,0.071,1.14
+24,Algorithme Génétique,435000,3.42,0.46
+24,Optimisation exacte,437000,1.203,0.0

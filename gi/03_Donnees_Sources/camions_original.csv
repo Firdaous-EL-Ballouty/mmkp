@@ -1,0 +1,6 @@
+﻿Code_Camion,Type_Camion,Capacite_Poids_kg,Capacite_Volume_m3,Capacite_Palettes,Cout_Utilisation_DH
+C01,Fourgon urbain,650,6.0,5,900
+C02,Camion porteur 7T,1100,10.0,8,1400
+C03,Camion porteur 12T,1650,14.0,11,1900
+C04,Semi-remorque,2300,20.0,16,2600
+C05,Camion express,800,7.2,6,1100

@@ -1,0 +1,6 @@
+﻿Code_Camion,Type_Camion,Capacite_Poids_kg,Capacite_Volume_m3,Capacite_Palettes,Cout_Utilisation_DH,Poids_Charge_kg,Volume_Charge_m3,Palettes_Chargees,Valeur_Transportee_DH,Nb_Lignes,Quantite_Chargee,Taux_Remplissage_Poids_%,Taux_Remplissage_Volume_%,Taux_Remplissage_Palettes_%,Poids_Restant_kg,Volume_Restant_m3,Palettes_Restantes,Taux_Utilisation_Moyen_%
+C01,Fourgon urbain,650,6.0,5,900,486.0,3.88,5.0,49300,4,8,74.77,64.67,100.0,164.0,2.12,0.0,79.81
+C02,Camion porteur 7T,1100,10.0,8,1400,694.0,6.43,8.0,88200,7,21,63.09,64.3,100.0,406.0,3.57,0.0,75.8
+C03,Camion porteur 12T,1650,14.0,11,1900,1208.0,12.56,11.0,85900,6,22,73.21,89.71,100.0,442.0,1.44,0.0,87.64
+C04,Semi-remorque,2300,20.0,16,2600,1512.0,13.22,16.0,161700,9,72,65.74,66.1,100.0,788.0,6.78,0.0,77.28
+C05,Camion express,800,7.2,6,1100,540.0,6.53,5.95,84100,6,38,67.5,90.69,99.17,260.0,0.67,0.05,85.79

@@ -1,0 +1,33 @@
+﻿Code_Camion,Code_Produit,Designation,Categorie,Fragile,Quantite_Chargee,Poids_kg,Volume_m3,Palettes,Valeur_DH,Priorite,Methode
+C01,P007,Climatiseur mural,Électroménager moyen,Oui,3,105.0,1.26,1.5,11700,5,exacte_scipy
+C01,P008,Carton accessoires électriques,Accessoires,Non,1,8.0,0.08,0.1,600,2,exacte_scipy
+C01,P009,Moteur industriel compact,Composant industriel,Non,3,288.0,1.14,2.4,29400,5,exacte_scipy
+C01,P015,Palette connecteurs,Composants petits,Non,1,85.0,1.4,1.0,7600,5,exacte_scipy
+C02,P003,Four encastrable,Électroménager moyen,Oui,1,38.0,0.45,0.5,2400,4,exacte_scipy
+C02,P006,Téléviseur 32 pouces,Électronique fragile,Oui,4,44.0,0.48,0.8,7200,4,exacte_scipy
+C02,P007,Climatiseur mural,Électroménager moyen,Oui,2,70.0,0.84,1.0,7800,5,exacte_scipy
+C02,P012,Panneau électrique,Équipement technique,Oui,6,168.0,1.32,2.1,27600,5,exacte_scipy
+C02,P017,Imprimante industrielle,Équipement technique,Oui,2,94.0,1.04,1.0,14600,4,exacte_scipy
+C02,P018,Générateur portable,Équipement lourd,Non,2,176.0,1.5,1.6,17800,5,exacte_scipy
+C02,P019,Lot outillage maintenance,Outillage,Non,4,104.0,0.8,1.0,10800,3,exacte_scipy
+C03,P003,Four encastrable,Électroménager moyen,Oui,6,228.0,2.7,3.0,14400,4,exacte_scipy
+C03,P006,Téléviseur 32 pouces,Électronique fragile,Oui,5,55.0,0.6,1.0,9000,4,exacte_scipy
+C03,P007,Climatiseur mural,Électroménager moyen,Oui,1,35.0,0.42,0.5,3900,5,exacte_scipy
+C03,P014,Palette pièces plastiques,Composants légers,Non,3,360.0,6.3,3.0,12600,3,exacte_scipy
+C03,P020,Batterie industrielle,Composant lourd,Non,5,310.0,0.9,1.5,27000,5,exacte_scipy
+C03,P024,Compresseur atelier,Équipement lourd,Non,2,220.0,1.64,2.0,19000,5,exacte_scipy
+C04,P001,Réfrigérateur 300L,Électroménager lourd,Oui,4,312.0,4.8,4.0,20800,5,exacte_scipy
+C04,P005,Téléviseur 55 pouces,Électronique fragile,Oui,7,154.0,2.1,2.45,25200,5,exacte_scipy
+C04,P008,Carton accessoires électriques,Accessoires,Non,19,152.0,1.52,1.9,11400,2,exacte_scipy
+C04,P010,Pompe hydraulique,Composant industriel,Non,5,270.0,1.2,2.5,31000,5,exacte_scipy
+C04,P011,Bobine câble cuivre,Matière / composant,Non,10,420.0,1.6,3.0,31000,4,exacte_scipy
+C04,P013,Kit capteurs IoT,Équipement technique,Oui,2,10.0,0.06,0.1,2400,4,exacte_scipy
+C04,P019,Lot outillage maintenance,Outillage,Non,4,104.0,0.8,1.0,10800,3,exacte_scipy
+C04,P021,Carton documents techniques,Documents,Oui,9,54.0,0.9,0.45,2700,1,exacte_scipy
+C04,P023,Module automate PLC,Électronique,Oui,12,36.0,0.24,0.6,26400,5,exacte_scipy
+C05,P013,Kit capteurs IoT,Équipement technique,Oui,16,80.0,0.48,0.8,19200,4,exacte_scipy
+C05,P015,Palette connecteurs,Composants petits,Non,3,255.0,4.2,3.0,22800,5,exacte_scipy
+C05,P017,Imprimante industrielle,Équipement technique,Oui,1,47.0,0.52,0.5,7300,4,exacte_scipy
+C05,P018,Générateur portable,Équipement lourd,Non,1,88.0,0.75,0.8,8900,5,exacte_scipy
+C05,P021,Carton documents techniques,Documents,Oui,1,6.0,0.1,0.05,300,1,exacte_scipy
+C05,P022,Routeur industriel,Électronique,Oui,16,64.0,0.48,0.8,25600,4,exacte_scipy

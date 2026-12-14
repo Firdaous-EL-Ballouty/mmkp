@@ -1,0 +1,6 @@
+﻿Code_Produit,Designation,Categorie,Poids_kg,Volume_m3,Valeur_DH,Quantite_Disponible,Palettes_Unitaires,Priorite,Fragile,Quantite_Chargee,Quantite_Non_Chargee
+P002,Machine à laver,Électroménager lourd,72,1.05,4100,5,1.0,5,Oui,0.0,5.0
+P003,Four encastrable,Électroménager moyen,38,0.45,2400,8,0.5,4,Oui,7.0,1.0
+P004,Micro-ondes,Électroménager léger,14,0.18,850,14,0.25,3,Oui,0.0,14.0
+P014,Palette pièces plastiques,Composants légers,120,2.1,4200,4,1.0,3,Non,3.0,1.0
+P016,Carton emballages,Emballage,18,0.65,500,12,0.35,1,Non,0.0,12.0

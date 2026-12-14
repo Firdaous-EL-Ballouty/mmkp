@@ -1,0 +1,25 @@
+﻿Code_Produit,Designation,Categorie,Poids_kg,Volume_m3,Valeur_DH,Quantite_Disponible,Palettes_Unitaires,Priorite,Fragile
+P001,Réfrigérateur 300L,Électroménager lourd,78,1.2,5200,4,1.0,5,Oui
+P002,Machine à laver,Électroménager lourd,72,1.05,4100,5,1.0,5,Oui
+P003,Four encastrable,Électroménager moyen,38,0.45,2400,8,0.5,4,Oui
+P004,Micro-ondes,Électroménager léger,14,0.18,850,14,0.25,3,Oui
+P005,Téléviseur 55 pouces,Électronique fragile,22,0.3,3600,7,0.35,5,Oui
+P006,Téléviseur 32 pouces,Électronique fragile,11,0.12,1800,9,0.2,4,Oui
+P007,Climatiseur mural,Électroménager moyen,35,0.42,3900,6,0.5,5,Oui
+P008,Carton accessoires électriques,Accessoires,8,0.08,600,20,0.1,2,Non
+P009,Moteur industriel compact,Composant industriel,96,0.38,9800,3,0.8,5,Non
+P010,Pompe hydraulique,Composant industriel,54,0.24,6200,5,0.5,5,Non
+P011,Bobine câble cuivre,Matière / composant,42,0.16,3100,10,0.3,4,Non
+P012,Panneau électrique,Équipement technique,28,0.22,4600,6,0.35,5,Oui
+P013,Kit capteurs IoT,Équipement technique,5,0.03,1200,18,0.05,4,Oui
+P014,Palette pièces plastiques,Composants légers,120,2.1,4200,4,1.0,3,Non
+P015,Palette connecteurs,Composants petits,85,1.4,7600,4,1.0,5,Non
+P016,Carton emballages,Emballage,18,0.65,500,12,0.35,1,Non
+P017,Imprimante industrielle,Équipement technique,47,0.52,7300,3,0.5,4,Oui
+P018,Générateur portable,Équipement lourd,88,0.75,8900,3,0.8,5,Non
+P019,Lot outillage maintenance,Outillage,26,0.2,2700,8,0.25,3,Non
+P020,Batterie industrielle,Composant lourd,62,0.18,5400,5,0.3,5,Non
+P021,Carton documents techniques,Documents,6,0.1,300,10,0.05,1,Oui
+P022,Routeur industriel,Électronique,4,0.03,1600,16,0.05,4,Oui
+P023,Module automate PLC,Électronique,3,0.02,2200,12,0.05,5,Oui
+P024,Compresseur atelier,Équipement lourd,110,0.82,9500,2,1.0,5,Non

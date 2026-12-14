@@ -1,0 +1,4 @@
+﻿Strategie,Valeur_DH,Taux_Satisfaction_%,Nb_Camions_Utilises,Quantite_Chargee,Gap_vs_Meilleure_%,Description
+A — Séquentielle (grand→petit),455200,88.52,5,151,2.69,Produits affectés au plus grand camion d'abord
+B — Best Fit (ajustement),461700,89.81,5,156,1.3,Camion avec espace résiduel minimal compatible
+C — GA Global (simultané),467800,91.01,5,158,0.0,GA répartit simultanément sur tous les camions

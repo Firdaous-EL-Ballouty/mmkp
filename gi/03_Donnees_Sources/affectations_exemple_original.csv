@@ -1,0 +1,33 @@
+﻿Code_Camion,Unite_ID,Code_Produit,Designation,Categorie,Quantite_Chargee,Poids_kg,Volume_m3,Palettes,Valeur_DH,Priorite,Methode
+C04,,P001,Réfrigérateur 300L,Électroménager lourd,4,312,4.8,4.0,20800,5,exacte_scipy
+C02,,P003,Four encastrable,Électroménager moyen,1,38,0.45,0.5,2400,4,exacte_scipy
+C03,,P003,Four encastrable,Électroménager moyen,6,228,2.7,3.0,14400,4,exacte_scipy
+C04,,P005,Téléviseur 55 pouces,Électronique fragile,7,154,2.1,2.4499999999999997,25200,5,exacte_scipy
+C02,,P006,Téléviseur 32 pouces,Électronique fragile,4,44,0.48,0.8,7200,4,exacte_scipy
+C03,,P006,Téléviseur 32 pouces,Électronique fragile,5,55,0.6,1.0,9000,4,exacte_scipy
+C01,,P007,Climatiseur mural,Électroménager moyen,3,105,1.26,1.5,11700,5,exacte_scipy
+C02,,P007,Climatiseur mural,Électroménager moyen,2,70,0.84,1.0,7800,5,exacte_scipy
+C03,,P007,Climatiseur mural,Électroménager moyen,1,35,0.42,0.5,3900,5,exacte_scipy
+C01,,P008,Carton accessoires électriques,Accessoires,1,8,0.08,0.1,600,2,exacte_scipy
+C04,,P008,Carton accessoires électriques,Accessoires,19,152,1.52,1.9000000000000001,11400,2,exacte_scipy
+C01,,P009,Moteur industriel compact,Composant industriel,3,288,1.1400000000000001,2.4000000000000004,29400,5,exacte_scipy
+C04,,P010,Pompe hydraulique,Composant industriel,5,270,1.2,2.5,31000,5,exacte_scipy
+C04,,P011,Bobine câble cuivre,Matière / composant,10,420,1.6,3.0,31000,4,exacte_scipy
+C02,,P012,Panneau électrique,Équipement technique,6,168,1.32,2.0999999999999996,27600,5,exacte_scipy
+C04,,P013,Kit capteurs IoT,Équipement technique,2,10,0.06,0.1,2400,4,exacte_scipy
+C05,,P013,Kit capteurs IoT,Équipement technique,16,80,0.48,0.8,19200,4,exacte_scipy
+C03,,P014,Palette pièces plastiques,Composants légers,3,360,6.300000000000001,3.0,12600,3,exacte_scipy
+C01,,P015,Palette connecteurs,Composants petits,1,85,1.4,1.0,7600,5,exacte_scipy
+C05,,P015,Palette connecteurs,Composants petits,3,255,4.199999999999999,3.0,22800,5,exacte_scipy
+C02,,P017,Imprimante industrielle,Équipement technique,2,94,1.04,1.0,14600,4,exacte_scipy
+C05,,P017,Imprimante industrielle,Équipement technique,1,47,0.52,0.5,7300,4,exacte_scipy
+C02,,P018,Générateur portable,Équipement lourd,2,176,1.5,1.6,17800,5,exacte_scipy
+C05,,P018,Générateur portable,Équipement lourd,1,88,0.75,0.8,8900,5,exacte_scipy
+C02,,P019,Lot outillage maintenance,Outillage,4,104,0.8,1.0,10800,3,exacte_scipy
+C04,,P019,Lot outillage maintenance,Outillage,4,104,0.8,1.0,10800,3,exacte_scipy
+C03,,P020,Batterie industrielle,Composant lourd,5,310,0.8999999999999999,1.5,27000,5,exacte_scipy
+C04,,P021,Carton documents techniques,Documents,9,54,0.9,0.45,2700,1,exacte_scipy
+C05,,P021,Carton documents techniques,Documents,1,6,0.1,0.05,300,1,exacte_scipy
+C05,,P022,Routeur industriel,Électronique,16,64,0.48,0.8,25600,4,exacte_scipy
+C04,,P023,Module automate PLC,Électronique,12,36,0.24,0.6000000000000001,26400,5,exacte_scipy
+C03,,P024,Compresseur atelier,Équipement lourd,2,220,1.64,2.0,19000,5,exacte_scipy

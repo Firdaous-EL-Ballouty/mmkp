@@ -1,0 +1,7 @@
+﻿Methode,Valeur_DH,Taux_Satisfaction_%,Quantite_Chargee,Temps_s,Gap_vs_Meilleure_%
+Méthode manuelle simulée,451600,87.83,129,0.003,3.75
+Gloutonne simple,466500,90.72,162,0.004,0.57
+Gloutonne améliorée,468600,91.13,153,0.005,0.13
+Prog. Dynamique (1D poids),459200,89.37,144,0.071,2.13
+Algorithme Génétique,467800,91.01,158,3.42,0.3
+Optimisation exacte,469200,91.25,161,1.2,0.0

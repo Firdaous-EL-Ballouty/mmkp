@@ -1,0 +1,75 @@
+-- Mesures DAX recommandees pour les fichiers *_clean.csv
+-- Noms de tables conseilles dans Power BI :
+-- produits_clean, camions_clean, affectations_clean, kpi_camions_clean, kpi_global_clean
+
+Valeur totale transportée =
+SUM(affectations_clean[Valeur_DH])
+
+Poids total chargé =
+SUM(affectations_clean[Poids_kg])
+
+Volume total chargé =
+SUM(affectations_clean[Volume_m3])
+
+Palettes chargées =
+SUM(affectations_clean[Palettes])
+
+Quantité chargée =
+SUM(affectations_clean[Quantite_Chargee])
+
+Quantité disponible =
+SUM(produits_clean[Quantite_Disponible])
+
+Valeur disponible =
+SUMX(produits_clean, produits_clean[Valeur_DH] * produits_clean[Quantite_Disponible])
+
+Taux satisfaction valeur % =
+DIVIDE([Valeur totale transportée], [Valeur disponible], 0) * 100
+
+Taux satisfaction quantité % =
+DIVIDE([Quantité chargée], [Quantité disponible], 0) * 100
+
+Nombre camions utilisés =
+CALCULATE(
+    DISTINCTCOUNT(affectations_clean[Code_Camion]),
+    affectations_clean[Quantite_Chargee] > 0
+)
+
+Nombre produits chargés =
+DISTINCTCOUNT(affectations_clean[Code_Produit])
+
+Nombre produits non chargés =
+COUNTROWS(FILTER(produits_non_charges_clean, produits_non_charges_clean[Quantite_Non_Chargee] > 0))
+
+Capacité poids totale =
+SUM(camions_clean[Capacite_Poids_kg])
+
+Capacité volume totale =
+SUM(camions_clean[Capacite_Volume_m3])
+
+Capacité palettes totale =
+SUM(camions_clean[Capacite_Palettes])
+
+Taux remplissage poids global % =
+DIVIDE([Poids total chargé], [Capacité poids totale], 0) * 100
+
+Taux remplissage volume global % =
+DIVIDE([Volume total chargé], [Capacité volume totale], 0) * 100
+
+Taux remplissage palettes global % =
+DIVIDE([Palettes chargées], [Capacité palettes totale], 0) * 100
+
+Valeur par kg =
+DIVIDE([Valeur totale transportée], [Poids total chargé], 0)
+
+Valeur par m3 =
+DIVIDE([Valeur totale transportée], [Volume total chargé], 0)
+
+Poids restant =
+[Capacité poids totale] - [Poids total chargé]
+
+Volume restant =
+[Capacité volume totale] - [Volume total chargé]
+
+Palettes restantes =
+[Capacité palettes totale] - [Palettes chargées]
